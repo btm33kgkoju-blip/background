@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body{
+        background-color: yellow;
+        background-image: url(https://uploads.onecompiler.io/442z42qn9/446n7h6u2/ball-removebg-preview.png);
+        background-repeat: no-repeat;
+        background-position: top right;
+        background-attachment: fixed;
+      }
+        </style>
+  </head>
+  <body>
+    
+ Hello World
+  </body>
+</html>
